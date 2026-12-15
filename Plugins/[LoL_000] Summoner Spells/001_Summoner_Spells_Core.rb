@@ -95,26 +95,37 @@ class Battle
   attr_accessor :summoner_spells
   attr_accessor :summoner_spells_charges
 
-  alias lol_pbStartBattleCore pbStartBattleCore
-  def pbStartBattleCore
-    lol_pbStartBattleCore
+  alias lol_initialize initialize
+  def initialize(*args)
+    lol_initialize(*args)
     pbInitSummonerSpells
   end
 
+  alias lol_pbStartBattleCore pbStartBattleCore
+  def pbStartBattleCore
+    pbInitSummonerSpells
+    lol_pbStartBattleCore
+  end
+
   # Initializes Summoner Spells ONLY for Trainer Battles (Option 4)
-  def pbInitSummonerSpells
+  def pbInitSummonerSpells(force = false)
+    if !force && @summoner_spells && @summoner_spells[0] && !@summoner_spells[0].empty?
+      return
+    end
+
     @summoner_spells = { 0 => [], 1 => [] }
     @summoner_spells_charges = { 0 => {}, 1 => {} }
 
     return if !trainerBattle? # Disabled in wild Pokémon battles!
 
     # 1. Player Spells (Side 0)
-    player_spells = $PokemonGlobal ? $PokemonGlobal.summoner_spells : [:FLASH, :IGNITE]
+    player_spells = ($PokemonGlobal && $PokemonGlobal.respond_to?(:summoner_spells)) ? $PokemonGlobal.summoner_spells : [:FLASH, :IGNITE]
+    player_spells ||= [:FLASH, :IGNITE]
     @summoner_spells[0] = player_spells.clone
     player_spells.each { |sp| @summoner_spells_charges[0][sp] = 1 }
 
     # 2. Opponent Spells (Side 1)
-    opponent_spells = pbDetermineOpponentSummonerSpells
+    opponent_spells = pbDetermineOpponentSummonerSpells || [:FLASH, :IGNITE]
     @summoner_spells[1] = opponent_spells.clone
     opponent_spells.each { |sp| @summoner_spells_charges[1][sp] = 1 }
   end
@@ -124,7 +135,7 @@ class Battle
     return [:FLASH, :IGNITE] if !tr
 
     type_id = tr.trainer_type
-    name = tr.name.upcase
+    name = tr.name ? tr.name.upcase : ""
 
     # Custom boss setups
     if name.include?("KAEL") || name.include?("DRAVEN") || name.include?("DARIUS") || name.include?("NOXUS")
@@ -182,7 +193,7 @@ class Battle
       heal_amt = [(user_battler.totalhp * 0.35).floor, 1].max
       user_battler.pbRecoverHP(heal_amt)
       user_battler.effects[PBEffects::Confusion] = 0
-      user_battler.pbRaiseStatStageByAbility(:SPEED, 1, user_battler, false) if user_battler.pbCanRaiseStatStage?(:SPEED, user_battler)
+      user_battler.pbRaiseStatStage(:SPEED, 1, user_battler, true) if user_battler.pbCanRaiseStatStage?(:SPEED, user_battler)
       pbDisplay(_INTL("{1} utilise 💚 SOIN !", caster_name))
       pbDisplay(_INTL("{1} récupère des PV et un élan de vitesse !", user_battler.pbThis))
 
@@ -204,5 +215,57 @@ class Battle
     end
 
     return true
+  end
+end
+
+#-------------------------------------------------------------------------------
+# Safeguard & Enhancements: Initial Rival Battle against Soren
+# - Prevents defeat teleport: party is fully healed on the spot (canLose)
+# - Custom reaction dialogue from Soren if defeated
+# - Prevents cutscene loop: Map 022 Event 7 is disabled when Switch 59 is ON
+#-------------------------------------------------------------------------------
+class TrainerBattle
+  class << self
+    attr_accessor :soren_defeat_dialogue
+
+    alias soren_canlose_start start
+    def start(*args)
+      is_soren = args[0] == :RIVAL1 && (args[1] == "Soren" || (args[1].is_a?(String) && args[1].upcase.include?("SOREN")))
+      if is_soren
+        setBattleRule("canLose")
+      end
+      outcome_won = soren_canlose_start(*args)
+      if is_soren && !outcome_won
+        @soren_defeat_dialogue = true
+      end
+      return outcome_won
+    end
+  end
+end
+
+class Interpreter
+  alias soren_rival_command_101 command_101
+  def command_101
+    if TrainerBattle.soren_defeat_dialogue
+      TrainerBattle.soren_defeat_dialogue = false
+      if @list && @index && @list[@index] && @list[@index].parameters
+        orig_param = @list[@index].parameters[0]
+        @list[@index].parameters[0] = "\\bSoren: Haha ! Victoire ! C'était un sacré premier duel ! Tes Pokémon ont bien combattu, je les ai tous soignés pour qu'ils soient d'attaque."
+        ret = soren_rival_command_101
+        @list[@index].parameters[0] = orig_param
+        return ret
+      end
+    end
+    return soren_rival_command_101
+  end
+end
+
+class Game_Event
+  alias soren_rival_event_start start
+  def start
+    if @map_id == 22 && @event && @event.id == 7 && $game_switches && $game_switches[59]
+      return
+    end
+    soren_rival_event_start
   end
 end

@@ -1,4 +1,4 @@
-﻿# See the documentation on the wiki to learn how to edit this file.
+# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 # Route 5 (41) - Route 4 Cycling Road (40)
 41,N,0,40,S,0
@@ -38,3 +38,7 @@
 47,E,8,52,W,0
 # Route 2 (21) - Route 7 (47)
 21,E,77,47,W,0
+# Route 1 (48) - Havre-Givre (76)
+48,N,0,76,S,0
+# Havre-Givre (76) - Frimedor (82) [Map076 x=18..21 <-> Map082 x=30..33]
+76,N,0,82,S,12

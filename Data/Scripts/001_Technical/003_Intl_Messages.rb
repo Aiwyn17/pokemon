@@ -22,6 +22,7 @@ module Translator
       # script texts from .rb files in Data/Scripts
       if $RGSS_SCRIPTS.length == 1
         Dir.all("Data/Scripts").each do |script_file|
+          next unless script_file.end_with?(".rb")
           if System.uptime - t >= 5
             t += 5
             Graphics.update
@@ -189,7 +190,7 @@ module Translator
   end
 
   def find_translatable_text_from_RGSS_script(items, script)
-    script.force_encoding(Encoding::UTF_8)
+    script = script.encode("UTF-8", invalid: :replace, undef: :replace, replace: "")
     script.scan(/(?:_INTL|_ISPRINTF)\s*\(\s*\"((?:[^\\\"]*\\\"?)*[^\"]*)\"/) do |s|
       string = s[0]
       string.gsub!(/\\r/, "\r")
@@ -202,7 +203,7 @@ module Translator
   end
 
   def find_translatable_text_from_event_script(items, script)
-    script.force_encoding(Encoding::UTF_8)
+    script = script.encode("UTF-8", invalid: :replace, undef: :replace, replace: "")
     script.scan(/(?:_I)\s*\(\s*\"((?:[^\\\"]*\\\"?)*[^\"]*)\"/) do |s|
       string = s[0]
       string.gsub!(/\\\"/, "\"")

@@ -8710,3 +8710,147 @@ TotalPP = 40
 Target = User
 FunctionCode = RaiseUserDefense1
 Description = The user withdraws its body into its hard shell, raising its Defense stat.
+
+#-------------------------------
+#-------------------------------
+[BLOODHUNT]
+Name = Blood Hunt
+Type = DARK
+Category = Status
+Accuracy = 0
+TotalPP = 10
+Target = User
+Priority = 1
+FunctionCode = BloodHunt
+Flags = CanProtect,CanMirrorMove
+Description = Detecte les faiblesses. Augmente la Vitesse de 1 cran, ou de 2 crans avec l'Attaque si un ennemi a moins de 50% PV.
+
+#-------------------------------
+[INFINITEDURESS]
+Name = Infinite Duress
+Type = DARK
+Category = Physical
+Power = 110
+Accuracy = 90
+TotalPP = 5
+Target = NearOther
+FunctionCode = InfiniteDuress
+Flags = Contact,CanProtect,CanMirrorMove,Biting
+Description = Se jette sur la cible, la neutralise et frappe 3 fois. 20% de contrecoup en cas d'echec.
+
+#-------------------------------
+[GLACIALBITE]
+Name = Glacial Bite
+Type = ICE
+Category = Physical
+Power = 65
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = GlacialBite
+Flags = Contact,CanProtect,CanMirrorMove,Biting
+Description = Morsure givree feroce. Restaure des PV a hauteur de 50% des degats infliges. 20% de geler.
+
+#-------------------------------
+[FRELJORDHOWL]
+Name = Freljord Howl
+Type = DARK
+Category = Status
+Accuracy = 100
+TotalPP = 10
+Target = AllNearFoes
+FunctionCode = FreljordHowl
+Flags = CanProtect,CanMirrorMove,Sound
+Description = Hurlement glacial qui reduit l'Attaque et la Vitesse ennemies. Peut apeurer sous la grele.
+
+#-------------------------------
+[APEXPREDATOR]
+Name = Apex Predator
+Type = ICE
+Category = Physical
+Power = 100
+Accuracy = 95
+TotalPP = 5
+Target = NearOther
+FunctionCode = ApexPredator
+Flags = Contact,CanMirrorMove
+Description = Bond supreme brisant les protections adverses et neutralisant la proie au tour d'impact.
+
+#-------------------------------
+[FRENZIEDMAUL]
+Name = Frenzied Maul
+Type = ELECTRIC
+Category = Physical
+Power = 65
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = FrenziedMaul
+Flags = Contact,CanProtect,CanMirrorMove
+Description = Frappe foudroyante marquant la cible. Double de puissance et soigne si deja marquee.
+
+#-------------------------------
+[THUNDERINGSMA]
+Name = Thundering Smash
+Type = FIGHTING
+Category = Physical
+Power = 70
+Accuracy = 100
+TotalPP = 10
+Priority = 1
+Target = NearOther
+FunctionCode = ThunderingSmash
+Flags = Contact,CanProtect,CanMirrorMove
+Description = Charge electrique a 4 pattes rapide. 30% de paralyser. Fait tresaillir si prioritaire.
+
+#-------------------------------
+[STORMBRINGER]
+Name = Stormbringer
+Type = FIGHTING
+Category = Physical
+Power = 120
+Accuracy = 85
+TotalPP = 5
+Target = NearOther
+FunctionCode = Stormbringer
+Flags = Contact,CanProtect,CanMirrorMove
+Description = Devient un colosse d'eclairs, frappe le sol, detruit les pieges et monte sa Defense.
+
+#-------------------------------
+[ICESHARDLOL]
+Name = Ice Shard
+Type = PSYCHIC
+Category = Special
+Power = 60
+Accuracy = 100
+TotalPP = 20
+Target = NearOther
+FunctionCode = IceShardLoL
+Flags = CanProtect,CanMirrorMove
+Description = Javelot de cristal runique qui se fragmente a l'impact et reduit la Vitesse ennemie.
+
+#-------------------------------
+[RINGOFFROST]
+Name = Ring of Frost
+Type = ICE
+Category = Special
+Power = 75
+Accuracy = 100
+TotalPP = 10
+Target = AllNearFoes
+FunctionCode = RingOfFrost
+Flags = CanProtect,CanMirrorMove
+Description = Cercle runique glacial qui enracine les ennemis et les empeche de fuir ou de switcher.
+
+#-------------------------------
+[FROZENTOMB]
+Name = Frozen Tomb
+Type = PSYCHIC
+Category = Special
+Power = 110
+Accuracy = 90
+TotalPP = 5
+Target = NearOther
+FunctionCode = FrozenTomb
+Flags = CanProtect,CanMirrorMove
+Description = Enferme l'ennemi dans la Glace Noire ou s'enferme soi-meme si PV bas pour se soigner.

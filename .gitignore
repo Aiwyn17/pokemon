@@ -31,3 +31,14 @@ Thumbs.db
 # Temp files
 
 ~*
+
+# Local automatic backups (keep locally, do not push to GitHub)
+*.bak
+*.bak_*
+*_backup_*.rxdata
+*.backup_*.rxdata
+*_backup_*.png
+*.backup_*.png
+*_BACKUP_*.png
+*_backup.png
+

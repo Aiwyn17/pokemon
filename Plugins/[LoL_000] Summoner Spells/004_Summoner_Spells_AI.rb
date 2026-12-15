@@ -14,6 +14,8 @@ class Battle::AI
   #-----------------------------------------------------------------------------
   def pbCheckAndUseSummonerSpellAI(idxBattler)
     return if !@battle.trainerBattle?
+    @battle.pbInitSummonerSpells if !@battle.summoner_spells || !@battle.summoner_spells[1]
+    return if !@battle.summoner_spells || !@battle.summoner_spells[1]
 
     enemy_battler = @battle.battlers[idxBattler]
     return if !enemy_battler || enemy_battler.fainted?
@@ -55,7 +57,9 @@ class Battle::AI
     # 5. EXHAUST THREAT-NEUTRALIZATION:
     # If player battler has boosted stats (>= 2 stages Atk/SpAtk), or high burst, and Exhaust is ready:
     if @battle.pbCanCastSummonerSpell?(1, :EXHAUST)
-      player_boosted = (player_battler.stages[:ATTACK] >= 2 || player_battler.stages[:SPECIAL_ATTACK] >= 2)
+      atk_stage = (player_battler.stages && player_battler.stages[:ATTACK]) ? player_battler.stages[:ATTACK] : 0
+      spatk_stage = (player_battler.stages && player_battler.stages[:SPECIAL_ATTACK]) ? player_battler.stages[:SPECIAL_ATTACK] : 0
+      player_boosted = (atk_stage >= 2 || spatk_stage >= 2)
       if player_boosted || (enemy_battler.hp <= (enemy_battler.totalhp * 0.60) && @battle.turnCount == 1)
         @battle.pbCastSummonerSpell(1, :EXHAUST, player_battler)
         return

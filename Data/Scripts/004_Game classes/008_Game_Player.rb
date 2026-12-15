@@ -491,7 +491,7 @@ class Game_Player < Game_Character
     end
     was_jumping = jumping?
     super
-    if was_jumping && !jumping? && !@transparent && (@tile_id > 0 || @character_name != "")
+    if was_jumping && !jumping? && !@transparent && ((@tile_id || 0) > 0 || @character_name != "")
       if !$PokemonGlobal.surfing || $game_temp.ending_surf
         spriteset = $scene.spriteset(map_id)
         spriteset&.addUserAnimation(Settings::DUST_ANIMATION_ID, self.x, self.y, true, 1)

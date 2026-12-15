@@ -1,4 +1,4 @@
-# See the documentation on the wiki to learn how to edit this file.
+﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [BULBASAUR]
 BackSprite = -4,0
@@ -4048,115 +4048,121 @@ ShadowSize = 3
 #-------------------------------
 [CAMALYX]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,22
 ShadowX = 0
 ShadowSize = 1
 #-------------------------------
 [ZIGGS]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,20
 ShadowX = 0
 ShadowSize = 1
 #-------------------------------
 [KINDRAME]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,12
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [AURELIASTRE]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,4
 ShadowX = 0
 ShadowSize = 3
 #-------------------------------
 [VORAGATH]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,10
 ShadowX = 0
 ShadowSize = 3
 #-------------------------------
 [SYLVERN]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,4
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [ROCPHITE]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,2
 ShadowX = 0
 ShadowSize = 3
 #-------------------------------
 [XENOSAI]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,6
 ShadowX = 0
 ShadowSize = 3
 #-------------------------------
 [OMBREVEX]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,4
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [FIDDLEFFROI]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,12
 ShadowX = 0
 ShadowSize = 2
 
 #-------------------------------
 [VOLIBJORN]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,6
 ShadowX = 0
 ShadowSize = 3
 #-------------------------------
 [VEILLIRIS]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,10
 ShadowX = 0
 ShadowSize = 1
 #-------------------------------
 [RUNOLITHE]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,5
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [RAGNARUNE]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,5
 ShadowX = 0
 ShadowSize = 3
 #-------------------------------
 [TYRAKOUP]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,6
 ShadowX = 0
 ShadowSize = 1
 #-------------------------------
 [THORAKLAK]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,4
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [GELOUPIOT]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,6
 ShadowX = 0
 ShadowSize = 1
 #-------------------------------
 [LYCANGLAS]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,4
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [FENRIMAS]
 BackSprite = 0,0
-FrontSprite = 0,0
+FrontSprite = 0,4
 ShadowX = 0
 ShadowSize = 3
+#-------------------------------
+[AVAREAL]
+BackSprite = 0,0
+FrontSprite = 0,4
+ShadowX = 0
+ShadowSize = 2

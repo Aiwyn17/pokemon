@@ -464,3 +464,12 @@ MapPosition = 0,13,11
 [042]   # Laboratoire du Professeur (Village de Depart)
 Name = Laboratoire de Freljord
 MapPosition = 0,13,11
+#-------------------------------
+[082]   # Frimedor (Capitale Ancestrale de Freljord)
+Name = Frimedor
+Outdoor = true
+ShowArea = true
+Weather = Snow,15
+BattleBack = field
+Environment = None
+MapPosition = 0,13,8

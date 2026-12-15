@@ -7,16 +7,20 @@ class Battle::Scene
   # Summoner Spells Menu in Battle
   #-----------------------------------------------------------------------------
   def pbSummonerSpellsMenu(idxBattler)
-    spells = @battle.summoner_spells[0] || []
+    @battle.pbInitSummonerSpells if !@battle.summoner_spells || !@battle.summoner_spells[0] || @battle.summoner_spells[0].empty?
+    spells = (@battle.summoner_spells && @battle.summoner_spells[0]) ? @battle.summoner_spells[0] : []
     if spells.empty?
       pbDisplay(_INTL("Aucun Sort d'Invocateur disponible !"))
       return false
     end
 
     commands = []
+    available_spells = []
     spells.each do |sp|
       data = LoLSummonerSpells.spell_data(sp)
-      charges = @battle.summoner_spells_charges[0][sp] || 0
+      next if !data
+      available_spells.push(sp)
+      charges = (@battle.summoner_spells_charges && @battle.summoner_spells_charges[0]) ? (@battle.summoner_spells_charges[0][sp] || 0) : 0
       status = (charges > 0) ? "[PRÊT]" : "[UTILISÉ]"
       commands.push("#{data[:symbol_icon]} #{data[:name]}  #{status}")
     end
@@ -25,10 +29,10 @@ class Battle::Scene
     msg = _INTL("Sorts d'Invocateur (Option 4) :")
     cmd = pbShowCommands(msg, commands, commands.length - 1)
 
-    if cmd >= 0 && cmd < spells.length
-      selected_spell = spells[cmd]
+    if cmd >= 0 && cmd < available_spells.length
+      selected_spell = available_spells[cmd]
       data = LoLSummonerSpells.spell_data(selected_spell)
-      charges = @battle.summoner_spells_charges[0][selected_spell] || 0
+      charges = (@battle.summoner_spells_charges && @battle.summoner_spells_charges[0]) ? (@battle.summoner_spells_charges[0][selected_spell] || 0) : 0
       if charges <= 0
         pbPlayBuzzerSE
         pbDisplay(_INTL("{1} a déjà été utilisé pendant ce duel !", data[:name]))

@@ -1,4 +1,4 @@
-﻿# See the documentation on the wiki to learn how to edit this file.
+# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [POKEMONTRAINER_Red]
 Name = Pokémon Trainer
@@ -399,3 +399,103 @@ Gender = Male
 BaseMoney = 100
 BattleBGM = Battle Champion
 VictoryBGM = Battle victory leader
+
+#-------------------------------
+[NOXIAN_SOLDIER]
+Name = Soldat de Noxus
+Gender = Male
+BaseMoney = 35
+
+#-------------------------------
+[TRIAL_GUARDIAN]
+Name = Gardien de l'Épreuve
+Gender = Male
+BaseMoney = 40
+
+#-------------------------------
+[NOXIAN_COMMANDER]
+Name = Commandant de Noxus
+Gender = Male
+BaseMoney = 80
+BattleBGM = Battle trainer
+VictoryBGM = Battle victory leader
+
+#-------------------------------
+[COMMANDANT_VALERIUS]
+Name = Commandant Valerius
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle trainer
+VictoryBGM = Battle victory leader
+
+#-------------------------------
+[FORGERON_ORNN]
+Name = Forgeron d'Ornn
+Gender = Male
+BaseMoney = 60
+BattleBGM = Battle wild
+VictoryBGM = Battle victory leader
+
+#-------------------------------
+[BLACKSMITH]
+Name = Forgeron
+Gender = Male
+BaseMoney = 50
+BattleBGM = Battle wild
+VictoryBGM = Battle victory leader
+
+#-------------------------------
+[FRELJORD_M]
+Name = Guerrier de Freljord
+Gender = Male
+BaseMoney = 40
+BattleBGM = Battle wild
+VictoryBGM = Battle victory wild
+
+#-------------------------------
+[FRELJORD_F]
+Name = Guerrière de Freljord
+Gender = Female
+BaseMoney = 40
+BattleBGM = Battle wild
+VictoryBGM = Battle victory wild
+
+#-------------------------------
+[FRELJORDIAN_M]
+Name = Dresseur de Freljord
+Gender = Male
+BaseMoney = 40
+BattleBGM = Battle wild
+VictoryBGM = Battle victory wild
+
+#-------------------------------
+[FRELJORDIAN_F]
+Name = Dresseuse de Freljord
+Gender = Female
+BaseMoney = 40
+BattleBGM = Battle wild
+VictoryBGM = Battle victory wild
+
+#-------------------------------
+[FRELJORD_WORKER]
+Name = Ouvrier de Freljord
+Gender = Male
+BaseMoney = 40
+BattleBGM = Battle wild
+VictoryBGM = Battle victory wild
+
+#-------------------------------
+[FRELJORD_CAMPER]
+Name = Campeur de Freljord
+Gender = Male
+BaseMoney = 30
+BattleBGM = Battle wild
+VictoryBGM = Battle victory wild
+
+#-------------------------------
+[FRELJORD_VILLAGER]
+Name = Villageois de Freljord
+Gender = Male
+BaseMoney = 35
+BattleBGM = Battle wild
+VictoryBGM = Battle victory wild

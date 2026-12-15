@@ -32,7 +32,10 @@ module FootprintsManager
 
     map = event.map
     return if !map
+    # Never spawn water ripples when walking across elevated bridges (Skybridge or horizontal wooden bridges)!
+    return if event == $game_player && $PokemonGlobal && $PokemonGlobal.bridge > 0
     tag = event.terrain_tag
+    return if tag.bridge || tag.id == :Bridge || tag.id == :NoEffect
 
     # Determine terrain category
     is_sand = tag.id == :Sand || tag.battle_environment == :Sand || FootprintsSettings::SAND_TERRAINS.include?(tag.id)
@@ -71,8 +74,10 @@ module FootprintsManager
     return if !$scene.is_a?(Scene_Map)
     return if !$game_player || $game_player.moving? || $game_player.jumping?
     return if $PokemonGlobal&.diving
+    return if $PokemonGlobal && $PokemonGlobal.bridge > 0
 
     tag = $game_player.terrain_tag
+    return if tag.bridge || tag.id == :Bridge || tag.id == :NoEffect
     is_water = tag.id == :Puddle || tag.id == :StillWater || tag.id == :Water || FootprintsSettings::WATER_TERRAINS.include?(tag.id)
     return if !is_water
 

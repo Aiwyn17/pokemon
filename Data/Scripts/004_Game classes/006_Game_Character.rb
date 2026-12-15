@@ -200,7 +200,7 @@ class Game_Character
   end
 
   def calculate_bush_depth
-    if @tile_id > 0 || @always_on_top || jumping?
+    if (@tile_id || 0) > 0 || @always_on_top || jumping?
       @bush_depth = 0
       return
     end
@@ -331,7 +331,7 @@ class Game_Character
   def screen_z(height = 0)
     return 999 if @always_on_top
     z = screen_y_ground
-    if @tile_id > 0
+    if (@tile_id || 0) > 0
       begin
         return z + (self.map.priorities[@tile_id] * 32)
       rescue

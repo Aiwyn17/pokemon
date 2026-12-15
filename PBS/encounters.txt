@@ -1,4 +1,4 @@
-﻿# See the documentation on the wiki to learn how to edit this file.
+# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [002] # Lappet Town
 Water,2
@@ -309,3 +309,47 @@ Land,21
     10,PIKACHU,11,14
     10,SANDSHREW_1,11,14
     10,VULPIX_1,11,14
+#-------------------------------
+[048] # Route 1 Freljord
+Land,21
+    35,GELOUPIOT,3,5
+    30,TYRAKOUP,3,5
+    20,CAMALYX,3,5
+    10,PIDGEY,2,4
+    5,RATTATA,2,4
+LandNight,21
+    35,GELOUPIOT,3,5
+    30,TYRAKOUP,3,5
+    25,CAMALYX,3,5
+    10,HOOTHOOT,2,4
+
+
+
+#-------------------------------
+[078] # Salle des Statues
+Cave,15
+    30,GEODUDE,10,12
+    30,ZUBAT,10,12
+    20,ROCPHITE,11,13
+    20,GELOUPIOT,10,12
+#-------------------------------
+[079] # Labyrinthe de Verglas
+Cave,18
+    35,SWINUB,11,14
+    25,DELIBIRD,11,13
+    20,LYCANGLAS,13,15
+    20,SNEASEL,12,14
+#-------------------------------
+[080] # Abime Hurlant
+Cave,20
+    30,GOLBAT,13,16
+    25,GRAVELER,13,15
+    25,ROCPHITE,14,16
+    20,VORAGATH,13,15
+#-------------------------------
+[081] # Cratere du Crash
+Cave,15
+    30,KOFFING,13,15
+    30,MAGNEMITE,13,15
+    20,ZIGGS,14,16
+    20,XENOSAI,14,16

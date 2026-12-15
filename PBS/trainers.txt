@@ -1,4 +1,4 @@
-﻿# See the documentation on the wiki to learn how to edit this file.
+# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [CAMPER,Liam]
 LoseText = A very good battle, indeed!
@@ -116,3 +116,155 @@ Pokemon = CHARIZARD,63
     Item = SITRUSBERRY
 Pokemon = BLASTOISE,63
     Item = SITRUSBERRY
+#-------------------------------
+[RIVAL1,Soren]
+LoseText = Bien joué ! Tu as un sacré potentiel pour l'Épreuve !
+Pokemon = TYRAKOUP,5
+#-------------------------------
+[RIVAL1,Soren,1]
+LoseText = Bien joué ! Tu as un sacré potentiel pour l'Épreuve !
+Pokemon = VEILLIRIS,5
+#-------------------------------
+[RIVAL1,Soren,2]
+LoseText = Bien joué ! Tu as un sacré potentiel pour l'Épreuve !
+Pokemon = GELOUPIOT,5
+#-------------------------------
+[HIKER,Krag]
+LoseText = Impressionnant... Tu as l'étoffe d'un véritable champion de Freljord ! Passe, le chemin de Havre-Givre t'est ouvert !
+Pokemon = ROCPHITE,6
+Pokemon = TYRAKOUP,7
+
+#-------------------------------
+[NOXIAN_SOLDIER,Soldat Kael]
+Items = POTION
+LoseText = Argh... la puissance de Freljord n'est pas un mythe...
+Pokemon = ROCPHITE,13
+    Moves = ROCKTHROW,SMACKDOWN,DEFENSECURL,HARDEN
+Pokemon = VORAGATH,14
+    Moves = BITE,BUGBITE,FEINTATTACK,SCARYFACE
+#-------------------------------
+[NOXIAN_SOLDIER,Soldat Draven]
+Items = SUPERPOTION
+LoseText = Le General Swain saura que vous avez interfere !
+Pokemon = XENOSAI,14
+    Moves = DIG,BITE,MUDSHOT,TORMENT
+Pokemon = ZIGGS,15
+    Moves = FLAMEBURST,METALSOUND,INCINERATE,SWIFT
+
+#-------------------------------
+[TRIAL_GUARDIAN,Gardien Kaelen]
+LoseText = Tu as percé le premier voile des brumes ancestrales...
+Pokemon = ROCPHITE,12
+    Moves = ROCKTHROW,HARDEN,SMACKDOWN
+Pokemon = TYRAKOUP,13
+    Moves = MACHPUNCH,LEER,FOCUSENERGY
+#-------------------------------
+[TRIAL_GUARDIAN,Chaman Varek]
+LoseText = La volonté du blizzard fléchit devant ta flamme...
+Pokemon = GELOUPIOT,13
+    Moves = POWDERSNOW,BABYDOLLEYES,QUICKATTACK,BITE
+Pokemon = VEILLIRIS,13
+    Moves = CONFUSION,TELEPORT,LUCKYCHANT,HYPNOSIS
+#-------------------------------
+[TRIAL_GUARDIAN,Chaman Sylas]
+LoseText = Les Démi-Dieux te reconnaissent... L'ultime sanctuaire t'attend !
+Pokemon = ROCPHITE,14
+    Moves = ROCKTHROW,MAGNITUDE,SMACKDOWN
+Pokemon = FENRIMAS,15
+    Moves = ICICLECRASH,BITE,ICEFANG,MIST
+
+#-------------------------------
+[TRIAL_GUARDIAN,Gardien Sigurd]
+LoseText = Le vent de l'Abîme ne t'a pas brisé... Tu mérites de franchir le gouffre !
+Pokemon = ROCPHITE,14
+    Moves = ROCKTHROW,MAGNITUDE,SMACKDOWN,ROCKPOLISH
+Pokemon = THORAKLAK,15
+    Moves = THUNDERPUNCH,MACHPUNCH,SPARK,LEER
+#-------------------------------
+[TRIAL_GUARDIAN,Sentinelle Vagn]
+LoseText = Tu as bravé la tempête hurlante ! L'accès au Cratère du Dirigeable t'appartient !
+Pokemon = LYCANGLAS,15
+    Moves = ICEFANG,PURSUIT,ASSURANCE,POWDERSNOW
+Pokemon = RUNOLITHE,15
+    Moves = CONFUSION,MUDSLAP,ROCKTOMB,PSYBEAM
+#-------------------------------
+[CAMPER,Garde Freljord]
+LoseText = Tu es digne de traverser nos terres...
+Pokemon = SWINUB,5
+
+#-------------------------------
+[NOXIAN_COMMANDER,Valerius]
+Items = SUPERPOTION,SUPERPOTION
+LoseText = Ce n'est qu'un contretemps... L'Empire s'emparera de ce monde, avec ou sans vous !
+Pokemon = VORAGATH,17
+    Moves = BITE,BUGBITE,CRUNCH,XSCISSOR
+Pokemon = ZIGGS,18
+    Moves = FLAMEBURST,METALSOUND,INCINERATE,SWIFT
+Pokemon = ROCPHITE,18
+    Moves = ROCKTHROW,SMACKDOWN,HARDEN,BULLDOZE
+
+#-------------------------------
+[COMMANDANT_VALERIUS,Valerius]
+Items = SUPERPOTION,SUPERPOTION
+LoseText = Ce n'est qu'un contretemps... L'Empire s'emparera de ce monde, avec ou sans vous !
+Pokemon = VORAGATH,17
+    Moves = BITE,BUGBITE,CRUNCH,XSCISSOR
+Pokemon = ZIGGS,18
+    Moves = FLAMEBURST,METALSOUND,INCINERATE,SWIFT
+Pokemon = ROCPHITE,18
+    Moves = ROCKTHROW,SMACKDOWN,HARDEN,BULLDOZE
+
+#-------------------------------
+[FORGERON_ORNN,Balgor]
+Items = HYPERPOTION
+LoseText = Le fer plie sous le marteau... et ma fougue devant ta force !
+Pokemon = ROCPHITE,16
+    Moves = ROCKTHROW,SMACKDOWN,HARDEN,BULLDOZE
+Pokemon = TORKOAL,16
+    Moves = SMOG,EMBER,SMOKESCREEN,FLAMEWHEEL
+Pokemon = STEELIX,18
+    Moves = TACKLE,HARDEN,ROCKTHROW,RAGE
+
+#-------------------------------
+[FRELJORD_M,Sven]
+LoseText = Le blizzard ne m'avait jamais préparé à une telle chaleur au combat !
+Pokemon = SNORUNT,14
+    Moves = POWDERSNOW,LEER,DOUBLETEAM,ICESHARD
+Pokemon = SWINUB,15
+    Moves = TACKLE,ODORSLEUTH,MUDSPORT,POWDERSNOW
+Pokemon = SPHEAL,16
+    Moves = DEFENSECURL,POWDERSNOW,WATERGUN,ENCORE
+
+#-------------------------------
+[FRELJORD_F,Freya]
+LoseText = Ta détermination brise même le vrai-givre de nos terres !
+Pokemon = BERGMITE,14
+    Moves = RAPIDSPIN,HARDEN,ICESHARD,ICICLESPEAR
+Pokemon = SNOVER,15
+    Moves = POWDERSNOW,LEER,RAZORLEAF,ICYWIND
+Pokemon = SNEASEL,16
+    Moves = SCRATCH,LEER,TAUNT,QUICKATTACK
+
+#-------------------------------
+[FRELJORD_WORKER,Gunnar]
+LoseText = Mes bras taillent le roc et la glace, mais ta force est digne des légendes !
+Pokemon = ROGGENROLA,14
+    Moves = TACKLE,HARDEN,SANDATTACK,HEADBUTT
+Pokemon = BERGMITE,15
+    Moves = RAPIDSPIN,HARDEN,ICESHARD,ICICLESPEAR
+
+#-------------------------------
+[FRELJORD_CAMPER,Olaf]
+LoseText = Même emmitouflé dans trois couches d'anorak, j'ai eu des frissons face à tes attaques !
+Pokemon = SWINUB,14
+    Moves = TACKLE,ODORSLEUTH,POWDERSNOW,MUDSPORT
+Pokemon = SNORUNT,15
+    Moves = POWDERSNOW,LEER,DOUBLETEAM,ICESHARD
+
+#-------------------------------
+[FRELJORD_VILLAGER,Einar]
+LoseText = Havre-Givre est fier d'accueillir un voyageur avec une telle flamme au fond du cœur.
+Pokemon = SPHEAL,15
+    Moves = DEFENSECURL,POWDERSNOW,WATERGUN,ENCORE
+Pokemon = SNOVER,16
+    Moves = POWDERSNOW,LEER,RAZORLEAF,ICYWIND
